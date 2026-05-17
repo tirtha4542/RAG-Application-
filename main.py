@@ -6,6 +6,8 @@ from langchain_classic.retrievers import MultiQueryRetriever
 from langchain_mistralai import ChatMistralAI
 from langchain_core.prompts import ChatPromptTemplate
 
+import utils.transport
+import utils.session
 load_dotenv()
 embedding_model = HuggingFaceEmbeddings(model_name="sentence-transformers/all-MiniLM-L6-v2")
 
